@@ -36,4 +36,3 @@ lake env lean LeanPractice/sample06.lean
 
 `lean LeanPractice/sample06.lean` のようにLeanを直接実行すると、Mathlibの
 検索パスが設定されないため `unknown module prefix 'Mathlib'` になります。
-# lean
