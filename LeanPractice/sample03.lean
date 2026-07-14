@@ -1,0 +1,6 @@
+-- 展開公式
+import Mathlib
+
+example (a b : Real) :
+    (a + b)^2 = a^2 + 2 * a * b + b^2 := by
+  ring
